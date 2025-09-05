@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phụ kiện điện thoại</title>
+    <!-- Font Inter từ Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #4c66ff, #9955ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .btn-primary {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 102, 255, 0.3);
+        }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.15);
+        }
+        .product-image {
+            transition: transform 0.4s ease;
+        }
+        .product-card:hover .product-image {
+            transform: scale(1.1);
+        }
+        .sticky-menu {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header (Giống với trang chủ) -->
+    <header class="bg-white sticky-menu card-shadow">
+        <nav class="container flex items-center justify-between py-4">
+            <a href="home.html" class="text-2xl font-bold text-gray-900">
+                Tech<span class="text-gradient">World</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-6 text-gray-600 font-medium">
+                <a href="sp.html" class="hover:text-gray-900 transition duration-300">Sản phẩm</a>
+                <a href="pk.html" class="hover:text-gray-900 transition duration-300">Phụ kiện</a>
+                <a href="km.html" class="hover:text-gray-900 transition duration-300">Khuyến mãi</a>
+                <a href="lh.html" class="hover:text-gray-900 transition duration-300">Liên hệ</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-gray-600 hover:text-gray-900 transition duration-300">
+                    <!-- Biểu tượng giỏ hàng bằng SVG -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.157 1.62.704 1.62h15.284c.861 0 1.334-.99.704-1.62L17 13m-10 0v1a3 3 0 003 3h4a3 3 0 003-3v-1m-4-7a1 1 0 11-2 0 1 1 0 012 0zm5 0a1 1 0 11-2 0 1 1 0 012 0z"></path>
+                    </svg>
+                </a>
+                <a href="#" class="py-2 px-4 rounded-full bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition duration-300 btn-primary">
+                    Đăng nhập
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Accessories Products Section -->
+    <section class="bg-white py-12 md:py-20">
+        <div class="container text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">Phụ kiện công nghệ</h2>
+            <p class="mt-2 text-lg text-gray-600">Những phụ kiện không thể thiếu cho chiếc điện thoại của bạn.</p>
+
+            <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Product Card 1 - Tai nghe -->
+                <div class="product-card bg-gray-50 p-6 rounded-3xl card-shadow">
+                    <div class="w-full h-56 flex items-center justify-center overflow-hidden rounded-2xl">
+                        <img src="https://placehold.co/400x400/C1C1F0/422B9E?text=Tai+nghe" alt="Tai nghe không dây" class="product-image w-2/3 md:w-full object-cover">
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-gray-900">Tai nghe không dây Tech Pro</h3>
+                    <p class="mt-1 text-gray-500">Âm thanh sống động, chống ồn chủ động</p>
+                    <p class="mt-2 text-2xl font-bold text-indigo-600">$199</p>
+                    <button class="mt-4 py-2 px-6 rounded-full bg-indigo-600 text-white font-semibold w-full btn-primary">
+                        Thêm vào giỏ
+                    </button>
+                </div>
+                
+                <!-- Product Card 2 - Sạc dự phòng -->
+                <div class="product-card bg-gray-50 p-6 rounded-3xl card-shadow">
+                    <div class="w-full h-56 flex items-center justify-center overflow-hidden rounded-2xl">
+                        <img src="https://placehold.co/400x400/E3D0F7/9966FF?text=Sạc+dự+phòng" alt="Sạc dự phòng" class="product-image w-2/3 md:w-full object-cover">
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-gray-900">Sạc dự phòng PowerBank 10000mAh</h3>
+                    <p class="mt-1 text-gray-500">Sạc nhanh 2 chiều, thiết kế mỏng nhẹ</p>
+                    <p class="mt-2 text-2xl font-bold text-indigo-600">$49</p>
+                    <button class="mt-4 py-2 px-6 rounded-full bg-indigo-600 text-white font-semibold w-full btn-primary">
+                        Thêm vào giỏ
+                    </button>
+                </div>
+
+                <!-- Product Card 3 - Ốp lưng -->
+                <div class="product-card bg-gray-50 p-6 rounded-3xl card-shadow">
+                    <div class="w-full h-56 flex items-center justify-center overflow-hidden rounded-2xl">
+                        <img src="https://placehold.co/400x400/B2EBF2/00BCD4?text=Ốp+lưng" alt="Ốp lưng" class="product-image w-2/3 md:w-full object-cover">
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-gray-900">Ốp lưng silicone bảo vệ</h3>
+                    <p class="mt-1 text-gray-500">Chống sốc, chống va đập, nhiều màu sắc</p>
+                    <p class="mt-2 text-2xl font-bold text-indigo-600">$15</p>
+                    <button class="mt-4 py-2 px-6 rounded-full bg-indigo-600 text-white font-semibold w-full btn-primary">
+                        Thêm vào giỏ
+                    </button>
+                </div>
+
+                <!-- Product Card 4 - Kính cường lực -->
+                <div class="product-card bg-gray-50 p-6 rounded-3xl card-shadow">
+                    <div class="w-full h-56 flex items-center justify-center overflow-hidden rounded-2xl">
+                        <img src="https://placehold.co/400x400/F0F0F0/888888?text=Kính+cường+lực" alt="Kính cường lực" class="product-image w-2/3 md:w-full object-cover">
+                    </div>
+                    <h3 class="mt-4 text-xl font-bold text-gray-900">Kính cường lực Super Guard</h3>
+                    <p class="mt-1 text-gray-500">Siêu cứng, chống trầy xước, chống bám vân tay</p>
+                    <p class="mt-2 text-2xl font-bold text-indigo-600">$10</p>
+                    <button class="mt-4 py-2 px-6 rounded-full bg-indigo-600 text-white font-semibold w-full btn-primary">
+                        Thêm vào giỏ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Giống với trang chủ) -->
+    <footer class="bg-gray-900 text-gray-400 py-10 md:py-16">
+        <div class="container grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+            <div>
+                <h4 class="text-white text-lg font-bold">TechWorld</h4>
+                <p class="mt-2 text-sm">Điện thoại và phụ kiện chính hãng.</p>
+            </div>
+            <div>
+                <h4 class="text-white text-lg font-bold">Về chúng tôi</h4>
+                <ul class="mt-2 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-white transition duration-300">Giới thiệu</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Tuyển dụng</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Điều khoản</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-lg font-bold">Hỗ trợ</h4>
+                <ul class="mt-2 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-white transition duration-300">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Chính sách bảo hành</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Chính sách đổi trả</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-lg font-bold">Liên hệ</h4>
+                <p class="mt-2 text-sm">
+                    Địa chỉ: 123 Đường Công Nghệ, TP. Sáng Tạo <br>
+                    Email: info@techworld.vn <br>
+                    Điện thoại: (028) 123 4567
+                </p>
+            </div>
+        </div>
+        <div class="container text-center mt-8 pt-8 border-t border-gray-700">
+            <p class="text-sm">&copy; 2024 TechWorld. Tất cả các quyền được bảo lưu.</p>
+        </div>
+    </footer>
+</body>
+</html>

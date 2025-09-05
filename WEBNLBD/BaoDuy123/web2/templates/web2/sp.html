@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm - Smartphone Pro 2024</title>
+    <!-- Font Inter từ Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #4c66ff, #9955ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .btn-primary {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 102, 255, 0.3);
+        }
+        .color-option {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: transform 0.2s ease, border 0.2s ease;
+            border: 2px solid transparent;
+        }
+        .color-option:hover {
+            transform: scale(1.1);
+        }
+        .color-option.selected {
+            border: 2px solid #4c66ff;
+            transform: scale(1.15);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        .sticky-menu {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header (Giống với trang chủ) -->
+    <header class="bg-white sticky-menu card-shadow">
+        <nav class="container flex items-center justify-between py-4">
+            <a href="home.html" class="text-2xl font-bold text-gray-900">
+                Tech<span class="text-gradient">World</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-6 text-gray-600 font-medium">
+                <a href="sp.html" class="hover:text-gray-900 transition duration-300">Sản phẩm</a>
+                <a href="pk.html" class="hover:text-gray-900 transition duration-300">Phụ kiện</a>
+                <a href="km.html" class="hover:text-gray-900 transition duration-300">Khuyến mãi</a>
+                <a href="lh.html" class="hover:text-gray-900 transition duration-300">Liên hệ</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-gray-600 hover:text-gray-900 transition duration-300">
+                    <!-- Biểu tượng giỏ hàng bằng SVG -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.157 1.62.704 1.62h15.284c.861 0 1.334-.99.704-1.62L17 13m-10 0v1a3 3 0 003 3h4a3 3 0 003-3v-1m-4-7a1 1 0 11-2 0 1 1 0 012 0zm5 0a1 1 0 11-2 0 1 1 0 012 0z"></path>
+                    </svg>
+                </a>
+                <a href="#" class="py-2 px-4 rounded-full bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition duration-300 btn-primary">
+                    Đăng nhập
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Details Section -->
+    <section class="py-12 md:py-20">
+        <div class="container bg-white rounded-3xl p-6 md:p-12 card-shadow flex flex-col lg:flex-row items-center lg:items-start space-y-10 lg:space-y-0 lg:space-x-12 animate-fade-in">
+            <!-- Product Image -->
+            <div class="w-full lg:w-1/2 flex justify-center">
+                <img src="https://placehold.co/600x600/EEECFF/673AB7?text=Smartphone+Pro+2024" alt="Smartphone Pro 2024" class="w-2/3 md:w-4/5 lg:w-full max-w-lg object-contain rounded-2xl">
+            </div>
+
+            <!-- Product Info -->
+            <div class="w-full lg:w-1/2 text-center lg:text-left">
+                <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900">Smartphone Pro 2024</h1>
+                <p class="mt-2 text-xl font-semibold text-indigo-600">$999</p>
+                
+                <p class="mt-6 text-gray-600 leading-relaxed">
+                    Khám phá Smartphone Pro 2024 với màn hình vô cực AMOLED tuyệt đẹp, hệ thống camera chuyên nghiệp với ống kính tele quang học 3x, và bộ xử lý siêu nhanh giúp bạn chiến mọi tựa game. Thiết kế nguyên khối sang trọng, bền bỉ cùng thời lượng pin cả ngày dài.
+                </p>
+
+                <!-- Color Options -->
+                <div class="mt-8">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Màu sắc:</h3>
+                    <div class="flex justify-center lg:justify-start space-x-4">
+                        <div class="color-option bg-black selected" data-color="black" title="Đen"></div>
+                        <div class="color-option bg-blue-500" data-color="blue" title="Xanh dương"></div>
+                        <div class="color-option bg-white border border-gray-300" data-color="white" title="Trắng"></div>
+                        <div class="color-option bg-pink-500" data-color="pink" title="Hồng"></div>
+                    </div>
+                </div>
+
+                <!-- Add to Cart Button -->
+                <div class="mt-10">
+                    <button class="py-4 px-12 rounded-full bg-indigo-600 text-white font-semibold text-lg w-full md:w-auto shadow-lg hover:bg-indigo-700 transition duration-300 btn-primary">
+                        Thêm vào giỏ hàng
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Giống với trang chủ) -->
+    <footer class="bg-gray-900 text-gray-400 py-10 md:py-16">
+        <div class="container grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+            <div>
+                <h4 class="text-white text-lg font-bold">TechWorld</h4>
+                <p class="mt-2 text-sm">Điện thoại và phụ kiện chính hãng.</p>
+            </div>
+            <div>
+                <h4 class="text-white text-lg font-bold">Về chúng tôi</h4>
+                <ul class="mt-2 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-white transition duration-300">Giới thiệu</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Tuyển dụng</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Điều khoản</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-lg font-bold">Hỗ trợ</h4>
+                <ul class="mt-2 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-white transition duration-300">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Chính sách bảo hành</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Chính sách đổi trả</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white text-lg font-bold">Liên hệ</h4>
+                <p class="mt-2 text-sm">
+                    Địa chỉ: 123 Đường Công Nghệ, TP. Sáng Tạo <br>
+                    Email: info@techworld.vn <br>
+                    Điện thoại: (028) 123 4567
+                </p>
+            </div>
+        </div>
+        <div class="container text-center mt-8 pt-8 border-t border-gray-700">
+            <p class="text-sm">&copy; 2024 TechWorld. Tất cả các quyền được bảo lưu.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // JavaScript cho hiệu ứng tương tác
+        const colorOptions = document.querySelectorAll('.color-option');
+        colorOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                // Xóa trạng thái 'selected' khỏi tất cả các tùy chọn
+                colorOptions.forEach(opt => opt.classList.remove('selected'));
+                // Thêm trạng thái 'selected' vào tùy chọn được click
+                option.classList.add('selected');
+                const selectedColor = option.getAttribute('data-color');
+                console.log('Màu sắc đã chọn:', selectedColor);
+                // Bạn có thể thêm logic để thay đổi hình ảnh sản phẩm tại đây
+            });
+        });
+    </script>
+</body>
+</html>
